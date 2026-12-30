@@ -45,6 +45,18 @@ python3 ib_calculator.py --hl 6,6,5 --sl 6,5,5 --ee A --tok B
 python3 ib_calculator.py --hl 6,5,4,4 --sl 3,2 --ee C --tok C --json
 ```
 
+### 3. [`university-grade-calculator`](https://github.com/Yanmai-Education/university-grade-calculator)
+
+- **Live App:** [yanmai-education.github.io/university-grade-calculator](https://yanmai-education.github.io/university-grade-calculator/)
+- **Coverage:** **3,481 official course assessment profiles** across **5 universities**: **UniMelb** (844), **USYD** (305), **UNSW** (745), **RMIT** (837), and **UCL** (750)
+- **Features:** Instant school & course-code fuzzy search with 1-click official weight & hurdle auto-import, `%` and fraction (`18/20`) score inputs, live weighted total converted to each university's official **Letter Grade** (`H1–N`, `HD–FA`, `HD–FL`, `HD–NN`, `1st–Fail` / `Distinction–Fail`) with Hurdle fail override, Final Exam target score reverse calculator, custom syllabus editor, URL deep links (`?school=unsw&course=COMM1140`), and **EN / 中文** toggle
+- **Standalone CLI (`grade_engine.py`, Python 3 stdlib only):**
+
+```bash
+# Calculate a course total & letter grade or required final exam targets
+python3 grade_engine.py --school unimelb --course ECON10004 --scores 82,85,88,
+```
+
 ---
 
 ## Public IB Study & Rubric Guides on `yanmai.us` · 官网公开教研资料
@@ -74,7 +86,8 @@ python3 ib_calculator.py --hl 6,5,4,4 --sl 3,2 --ee C --tok C --json
 
 ## Official Channels · 官方渠道
 
-- **Website / 官网:** [https://www.yanmai.us](https://www.yanmai.us) ([EN](https://www.yanmai.us/en/) · [繁體中文](https://www.yanmai.us/zh-hk/) · [简体中文](https://www.yanmai.us/))
+- **International High School (IB / A-Level / AP) / 国际课程官网:** [https://www.yanmai.us](https://www.yanmai.us) ([EN](https://www.yanmai.us/en/) · [繁體中文](https://www.yanmai.us/zh-hk/) · [简体中文](https://www.yanmai.us/))
+- **Yanmai Academy (University Tutoring) / 言麦学院大学课程官网:** [https://yanmaiacademy.com](https://yanmaiacademy.com/) ([澳洲站 `.org`](https://yanmaiacademy.org/) · [英国站 `.uk`](https://yanmaiacademy.uk/) · [北美站 `.us`](https://yanmaiacademy.us/))
 - **LinkedIn:** [linkedin.com/company/yanmai-education](https://www.linkedin.com/company/yanmai-education/)
 - **Wikidata:** [Q142645726](https://www.wikidata.org/wiki/Q142645726)
 - **Email / 联系邮箱:** `lilaoshi@yanmaiedu.cn`
