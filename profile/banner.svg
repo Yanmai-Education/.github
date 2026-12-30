@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Yanmai Education · 言麦教育 — Open-Source IBDP Study Tools &amp; Curriculum Guides">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e1b2c"/>
+      <stop offset="55%" stop-color="#112033"/>
+      <stop offset="100%" stop-color="#1a304b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#c5a483" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#c5a483" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card">
+      <rect x="0" y="0" width="1200" height="320" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow)"/>
+
+    <!-- Subtle architectural grid lines -->
+    <g stroke="#c5a483" stroke-opacity="0.09" stroke-width="1">
+      <line x1="940" y1="0" x2="940" y2="320"/>
+      <line x1="1060" y1="0" x2="1060" y2="320"/>
+      <line x1="860" y1="96" x2="1200" y2="96"/>
+      <line x1="860" y1="196" x2="1200" y2="196"/>
+    </g>
+
+    <!-- Minimal geometric crest -->
+    <g transform="translate(1038, 66)" fill="none" stroke="#c5a483" stroke-opacity="0.45" stroke-width="1.5">
+      <rect x="0" y="0" width="88" height="88" rx="14"/>
+      <path d="M22 64 L44 22 L66 64" stroke-opacity="0.7"/>
+      <line x1="30" y1="49" x2="58" y2="49" stroke-opacity="0.5"/>
+      <circle cx="44" cy="22" r="2.5" fill="#c5a483" fill-opacity="0.75" stroke="none"/>
+    </g>
+
+    <!-- Thin outer frame accent -->
+    <rect x="1" y="1" width="1198" height="318" rx="15" ry="15" fill="none" stroke="#c5a483" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Top eyebrow -->
+    <text x="68" y="72" fill="#c5a483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">YANMAI EDUCATION  ·  言 麦 教 育  ·  EST. 2021</text>
+
+    <!-- Main serif headline -->
+    <text x="68" y="138" fill="#f7f4ef" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="44" font-weight="700" letter-spacing="-0.5">Open-Source <tspan fill="#c5a483">IBDP Study Tools</tspan></text>
+    <text x="68" y="186" fill="#f7f4ef" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="38" font-weight="400" letter-spacing="-0.3">&amp; Curriculum Guides</text>
+
+    <!-- Bilingual subheadline -->
+    <text x="68" y="228" fill="#d7dce4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400">Zero-dependency exam timetables, 45-point diploma calculators &amp; 21-subject assessment references</text>
+    <text x="68" y="252" fill="#aeb7c4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400">面向 IB 学生与家庭的开源工具与公开教研指南</text>
+
+    <!-- Bottom divider rule -->
+    <line x1="68" y1="274" x2="1132" y2="274" stroke="#c5a483" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Footer labels -->
+    <text x="68" y="298" fill="#c5a483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2">WWW.YANMAI.US</text>
+    <text x="275" y="298" fill="#9aa5b5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.8">MIT LICENSED</text>
+    <text x="1132" y="298" text-anchor="end" fill="#9aa5b5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.8">OFFLINE-READY  ·  ZERO TRACKING</text>
+  </g>
+</svg>
